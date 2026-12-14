@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "11f9d99de51ac7627d67312529b7c0119bd91da1f6874967479f3475db89845c",
-      "source": {
-        "revision": "7b20133ca3b5d65061e12a68d25c25d7496ccf21",
-        "path": "README.md",
-        "sha256": "9b8430a7bdde7404e934a4d0fbb452662ebb33d0341dc5e87d82253e7b33f542",
-        "authors": [
-          "Paul Erdős",
-          "Ronald L. Graham"
-        ],
-        "locator": "1980 monograph, printed page 63, first question after the displayed finite sum.",
-        "prior_credit": "In his 1988 article, Erdős reported a proof communicated by Cusick in June 1987. Borwein and Loring gave an explicit family in 1990. Linmiao Xu formalized the affirmative answer in Lean."
-      },
       "reading": {
         "en": {
           "statement": "For a positive integer $n$, let $P(n)$ mean that there exist an integer $t\\ge 2$ and pairwise distinct positive integers $a_1,\\ldots,a_t$ satisfying\n$$\\frac{n}{2^n}=\\sum_{k=1}^t \\frac{a_k}{2^{a_k}}.$$\nAre there infinitely many positive integers $n$ for which $P(n)$ holds?",
@@ -36,7 +23,44 @@
           "title": "Erdős–Graham 问题：无穷多个正整数的加权二进制拆分",
           "value": "目标保留项的互异性与最小项数，并精确表达满足条件的整数有无穷多个。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "零不属于输入或见证项，零项和单项都达不到项数下限。原刊参数为二时只有一项，从参数三开始的无穷族满足项数要求。",
+        "correspondence": {
+          "conclusion": "冻结目标断言可作合格拆分的正整数构成无穷集合。目标的否定回答只有有限多个合格输入。",
+          "correspondence": "双语稿的拆分条件对应 Lean 中的有限索引函数、单射、逐项正性和有理数等式。正性与拆分谓词共同界定待计数的集合。",
+          "definitions": "每个正整数的权重等于该整数除以二的相应次幂。拆分是在有理数中把输入权重表示为有限个项的权重之和。",
+          "hypotheses": "输入和每个求和项都是正整数。每个见证至少有两项，各项两两不同。把见证按大小排序保留有理数和。",
+          "reviewer": "site-review-PeDPjOhm5L0Rn-Ef9cOaL_yHMAXfO6lo34B-2iQcqsk",
+          "scope": "本题计数的是有解的正整数输入。本次已知解的归功依据是 1988 年的脚注、1990 年的显式族和 Linmiao Xu 的第一版形式化。",
+          "source_statement": "1980 年专书印刷第 63 页在有限和等式之后，首先询问有解的正整数是否有无穷多个。"
+        },
+        "dependencies": "冻结目标使用 Mathlib 的自然数、有理数、有限求和和相应量词或集合记法。解答文献用于归功和解释已知范围。",
+        "domains": "输入和见证项按正整数取值，项数为至少为二的自然数，等式在有理数中求值。二的各个幂都非零。",
+        "evidence": {
+          "audit_sha256": "b3c37e9a877ce81d55e0d4c1549e55a12f6b63e261954d4dc13aa9c7e0c91b9f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5db1aad4e8bfc775c02dacdd5a223492bf1650f9615e7d5eeef3ed59f409a70e"
+        },
+        "nonvacuity": "输入四可用五和六的权重之和表示。原刊允许参数继续增长，从而给出无限多个互不相同的合格输入。",
+        "preparer": "site-publication-7b20133ca3b5d65061e12a68d25c25d7496ccf21",
+        "reviewer": "site-review-PeDPjOhm5L0Rn-Ef9cOaL_yHMAXfO6lo34B-2iQcqsk",
+        "source_sha256": "9b8430a7bdde7404e934a4d0fbb452662ebb33d0341dc5e87d82253e7b33f542",
+        "target_digest": "11f9d99de51ac7627d67312529b7c0119bd91da1f6874967479f3475db89845c"
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "1980 monograph, printed page 63, first question after the displayed finite sum.",
+        "path": "README.md",
+        "prior_credit": "In his 1988 article, Erdős reported a proof communicated by Cusick in June 1987. Borwein and Loring gave an explicit family in 1990. Linmiao Xu formalized the affirmative answer in Lean.",
+        "revision": "7b20133ca3b5d65061e12a68d25c25d7496ccf21",
+        "sha256": "9b8430a7bdde7404e934a4d0fbb452662ebb33d0341dc5e87d82253e7b33f542"
+      },
+      "state": "ready",
+      "target_digest": "11f9d99de51ac7627d67312529b7c0119bd91da1f6874967479f3475db89845c"
     }
   }
 }
