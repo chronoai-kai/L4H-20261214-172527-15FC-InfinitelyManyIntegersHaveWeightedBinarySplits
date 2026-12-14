@@ -15,15 +15,15 @@
       "state": "preparing",
       "target_digest": "11f9d99de51ac7627d67312529b7c0119bd91da1f6874967479f3475db89845c",
       "source": {
-        "revision": "b776005c927f36a19ec3c4c1b6764fff8cbe578c",
+        "revision": "7b20133ca3b5d65061e12a68d25c25d7496ccf21",
         "path": "README.md",
-        "sha256": "d330db7865bdb2f0afbb38b4dcea2a624b761257a06c8ca01bc20fb82a5181ec",
+        "sha256": "9b8430a7bdde7404e934a4d0fbb452662ebb33d0341dc5e87d82253e7b33f542",
         "authors": [
           "Paul Erdős",
           "Ronald L. Graham"
         ],
         "locator": "1980 monograph, printed page 63, first question after the displayed finite sum.",
-        "prior_credit": "Erdős reported Cusick’s proof in June 1987. Borwein and Loring gave an explicit family in 1990. Linmiao Xu verified the affirmative answer in Lean."
+        "prior_credit": "In his 1988 article, Erdős reported a proof communicated by Cusick in June 1987. Borwein and Loring gave an explicit family in 1990. Linmiao Xu formalized the affirmative answer in Lean."
       },
       "reading": {
         "en": {
