@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "排除输入零与见证项零。原刊构造的参数二只产生一项，原刊参数达到三后才给出目标需要的至少两项。",
+      "clause": "infinitely-many-weighted-binary-splits",
+      "conclusion": "冻结命题要求的是可拆分输入所成集合的无穷性。原问的肯定答案是该命题，否定答案是该集合有限。",
+      "definitions": "有限索引集上的函数列出各项，单射条件保证各项互异。自然数转成有理数后除以二的对应幂，有限和逐项使用同一权重。",
+      "dependencies": "对照的命题只依赖冻结文件中的拆分定义以及 Mathlib 的自然数、有理数和有限和。原文和后续成果提供出处及归功。",
+      "hypotheses": "目标要求输入为正。见证项也逐项为正，且项数下限为二。排序使任意合格见证与文献中的严格递增写法对应，有限和相同。",
+      "nonvacuity": "原刊的两项实例把输入四拆成五与六。随原刊参数逐次增大，左端输入严格增长，每组拆分都满足条件。",
+      "quantifiers": "外层断言满足拆分关系的正整数输入有无穷多个。对每个被计入的输入，分别存在有限项数及一组见证。",
+      "scope_and_credit": "原提问归于 Erdős 与 Graham。1988 年脚注记载 Cusick 通知证明的月份。Borwein 与 Loring 的显式族完整回答无穷性，Linmiao Xu 的固定形式化声明证明同一范围。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5db1aad4e8bfc775c02dacdd5a223492bf1650f9615e7d5eeef3ed59f409a70e",
+  "repository": "lean4human/L4H-20261214-172527-15FC-InfinitelyManyIntegersHaveWeightedBinarySplits",
+  "reviewer_operation": "site-review-PeDPjOhm5L0Rn-Ef9cOaL_yHMAXfO6lo34B-2iQcqsk",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "专书第 63 页首段给出有限和及无穷多个输入的问法。1990 年原刊引言明确重述互异的正整数项。冻结双语稿和 Lean 目标共同保留正整数输入、有限项数、互异性、精确权重等式与无穷性。证明目标回答有无穷多个，证明否定回答只有有限多个。",
+  "source_digest": "9b8430a7bdde7404e934a4d0fbb452662ebb33d0341dc5e87d82253e7b33f542",
+  "target_id": "proposition"
+}

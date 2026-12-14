@@ -1,0 +1,76 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For a positive integer $n$, let $P(n)$ mean that there exist an integer $t\\ge 2$ and pairwise distinct positive integers $a_1,\\ldots,a_t$ satisfying\n$$\\frac{n}{2^n}=\\sum_{k=1}^t \\frac{a_k}{2^{a_k}}.$$\nAre there infinitely many positive integers $n$ for which $P(n)$ holds?",
+      "id": "infinitely-many-weighted-binary-splits",
+      "lean_fragment": "def erdos261FiniteSplit (n : ℕ) : Prop :=\n  ∃ t : ℕ, 2 ≤ t ∧ ∃ a : Fin t → ℕ,\n    Function.Injective a ∧ (∀ k, 1 ≤ a k) ∧\n      (n : ℚ) / (2 : ℚ)^n = ∑ k : Fin t, (a k : ℚ) / (2 : ℚ)^(a k)\n\ndef wishpool_target_prop : Prop :=\n  {n : ℕ | 0 < n ∧ erdos261FiniteSplit n}.Infinite",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-7b20133ca3b5d65061e12a68d25c25d7496ccf21",
+  "reading": {
+    "en": {
+      "contribution": "The frozen proposition asks whether the set of positive integers admitting the specified split is infinite. A proof of its negation establishes that only finitely many positive integers admit such a split.",
+      "credit": "Erdős and Graham posed this question in their 1980 monograph. Erdős reported in 1988 that Cusick had communicated a proof in June 1987. Borwein and Loring published an explicit infinite family in 1990. Linmiao Xu formalized the affirmative answer in Lean.",
+      "motivation": "Erdős and Graham asked whether infinitely many positive integers have a weighted binary split. Each split uses at least two distinct positive integers.",
+      "statement": "For a positive integer $n$, let $P(n)$ mean that there exist an integer $t\\ge 2$ and pairwise distinct positive integers $a_1,\\ldots,a_t$ satisfying\n$$\\frac{n}{2^n}=\\sum_{k=1}^t \\frac{a_k}{2^{a_k}}.$$\nAre there infinitely many positive integers $n$ for which $P(n)$ holds?",
+      "title": "Erdős–Graham weighted binary splits for infinitely many positive integers"
+    },
+    "zh": {
+      "contribution": "冻结命题询问可作指定拆分的正整数是否构成无穷集合。证明其否定即可确认只有有限多个正整数可作这样的拆分。",
+      "credit": "Erdős 与 Graham 在 1980 年专书中提出此问。Erdős 在 1988 年记载，Cusick 于 1987 年 6 月向他告知一个证明。Borwein 与 Loring 在 1990 年给出一个显式的无穷族。Linmiao Xu 在 Lean 中形式化了肯定答案。",
+      "motivation": "Erdős 与 Graham 问，有无穷多个正整数可以作加权二进制拆分吗？每次拆分至少使用两个互异的正整数。",
+      "statement": "对正整数 $n$，设 $P(n)$ 表示存在整数 $t\\ge 2$ 和两两不同的正整数 $a_1,\\ldots,a_t$，使得\n$$\\frac{n}{2^n}=\\sum_{k=1}^t \\frac{a_k}{2^{a_k}}.$$\n满足 $P(n)$ 的正整数 $n$ 是否有无穷多个？",
+      "title": "Erdős–Graham 问题：无穷多个正整数的加权二进制拆分"
+    }
+  },
+  "repository": "lean4human/L4H-20261214-172527-15FC-InfinitelyManyIntegersHaveWeightedBinarySplits",
+  "review_scope": {
+    "boundary_cases": "零不属于输入或见证项，零项和单项都达不到项数下限。原刊参数为二时只有一项，从参数三开始的无穷族满足项数要求。",
+    "correspondence": {
+      "conclusion": "冻结目标断言可作合格拆分的正整数构成无穷集合。目标的否定回答只有有限多个合格输入。",
+      "correspondence": "双语稿的拆分条件对应 Lean 中的有限索引函数、单射、逐项正性和有理数等式。正性与拆分谓词共同界定待计数的集合。",
+      "definitions": "每个正整数的权重等于该整数除以二的相应次幂。拆分是在有理数中把输入权重表示为有限个项的权重之和。",
+      "hypotheses": "输入和每个求和项都是正整数。每个见证至少有两项，各项两两不同。把见证按大小排序保留有理数和。",
+      "reviewer": "site-review-PeDPjOhm5L0Rn-Ef9cOaL_yHMAXfO6lo34B-2iQcqsk",
+      "scope": "本题计数的是有解的正整数输入。本次已知解的归功依据是 1988 年的脚注、1990 年的显式族和 Linmiao Xu 的第一版形式化。",
+      "source_statement": "1980 年专书印刷第 63 页在有限和等式之后，首先询问有解的正整数是否有无穷多个。"
+    },
+    "dependencies": "冻结目标使用 Mathlib 的自然数、有理数、有限求和和相应量词或集合记法。解答文献用于归功和解释已知范围。",
+    "domains": "输入和见证项按正整数取值，项数为至少为二的自然数，等式在有理数中求值。二的各个幂都非零。",
+    "nonvacuity": "输入四可用五和六的权重之和表示。原刊允许参数继续增长，从而给出无限多个互不相同的合格输入。",
+    "preparer": "site-publication-7b20133ca3b5d65061e12a68d25c25d7496ccf21",
+    "reviewer": "site-review-PeDPjOhm5L0Rn-Ef9cOaL_yHMAXfO6lo34B-2iQcqsk",
+    "source_sha256": "9b8430a7bdde7404e934a4d0fbb452662ebb33d0341dc5e87d82253e7b33f542",
+    "target_digest": "11f9d99de51ac7627d67312529b7c0119bd91da1f6874967479f3475db89845c"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Paul Erdős",
+      "Ronald L. Graham"
+    ],
+    "locator": "1980 monograph, printed page 63, first question after the displayed finite sum.",
+    "path": "README.md",
+    "prior_credit": "In his 1988 article, Erdős reported a proof communicated by Cusick in June 1987. Borwein and Loring gave an explicit family in 1990. Linmiao Xu formalized the affirmative answer in Lean.",
+    "revision": "7b20133ca3b5d65061e12a68d25c25d7496ccf21",
+    "sha256": "9b8430a7bdde7404e934a4d0fbb452662ebb33d0341dc5e87d82253e7b33f542"
+  },
+  "source_digest": "9b8430a7bdde7404e934a4d0fbb452662ebb33d0341dc5e87d82253e7b33f542",
+  "sources": {
+    "README.md": {
+      "sha256": "9b8430a7bdde7404e934a4d0fbb452662ebb33d0341dc5e87d82253e7b33f542"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen scoped BigOperators\n\ndef erdos261FiniteSplit (n : ℕ) : Prop :=\n  ∃ t : ℕ, 2 ≤ t ∧ ∃ a : Fin t → ℕ,\n    Function.Injective a ∧ (∀ k, 1 ≤ a k) ∧\n      (n : ℚ) / (2 : ℚ)^n = ∑ k : Fin t, (a k : ℚ) / (2 : ℚ)^(a k)\n\ndef wishpool_target_prop : Prop :=\n  {n : ℕ | 0 < n ∧ erdos261FiniteSplit n}.Infinite\n",
+    "state": "preparing",
+    "target_digest": "11f9d99de51ac7627d67312529b7c0119bd91da1f6874967479f3475db89845c"
+  },
+  "target_id": "proposition"
+}
