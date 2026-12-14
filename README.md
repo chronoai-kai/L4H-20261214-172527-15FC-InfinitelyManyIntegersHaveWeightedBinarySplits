@@ -20,9 +20,9 @@ Authors: Paul Erdős, Ronald L. Graham
 
 Location: 1980 monograph, printed page 63, first question after the displayed finite sum.
 
-Erdős reported Cusick’s proof in June 1987. Borwein and Loring gave an explicit family in 1990. Linmiao Xu verified the affirmative answer in Lean.
+In his 1988 article, Erdős reported a proof communicated by Cusick in June 1987. Borwein and Loring gave an explicit family in 1990. Linmiao Xu formalized the affirmative answer in Lean.
 
-Previous manuscript commit: `492cd2531406d24681b2a7f53566efed0f803c01`
+Previous manuscript commit: `b776005c927f36a19ec3c4c1b6764fff8cbe578c`
 
 ## 中文题名
 
