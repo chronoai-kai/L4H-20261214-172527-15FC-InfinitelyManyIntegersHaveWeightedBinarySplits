@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-172527-15FC-InfinitelyManyIntegersHaveWeightedBinarySplits",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "11f9d99de51ac7627d67312529b7c0119bd91da1f6874967479f3475db89845c",
+      "source": {
+        "revision": "492cd2531406d24681b2a7f53566efed0f803c01",
+        "path": "README.md",
+        "sha256": "7f1476dfc6a66acfa0f730c561e15e1c0493dffd005bff8cc77fa9c7f47a1992",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "1980 monograph, printed page 63, first question after the displayed finite sum.",
+        "prior_credit": "Erdős reported Cusick’s proof in June 1987. Borwein and Loring gave an explicit family in 1990. Linmiao Xu verified the affirmative answer in Lean."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$, let $P(n)$ mean that there exist an integer $t\\ge 2$ and pairwise distinct positive integers $a_1,\\ldots,a_t$ satisfying\n$$\\frac{n}{2^n}=\\sum_{k=1}^t \\frac{a_k}{2^{a_k}}.$$\nAre there infinitely many positive integers $n$ for which $P(n)$ holds?",
+          "title": "Erdős–Graham weighted binary splits for infinitely many positive integers",
+          "value": "The target records infinitude with the original distinctness and minimum length conditions."
+        },
+        "zh": {
+          "statement": "对正整数 $n$，设 $P(n)$ 表示存在整数 $t\\ge 2$ 和两两不同的正整数 $a_1,\\ldots,a_t$，使得\n$$\\frac{n}{2^n}=\\sum_{k=1}^t \\frac{a_k}{2^{a_k}}.$$\n满足 $P(n)$ 的正整数 $n$ 是否有无穷多个？",
+          "title": "Erdős–Graham 问题：无穷多个正整数的加权二进制拆分",
+          "value": "目标保留项的互异性与最小项数，并精确表达满足条件的整数有无穷多个。"
+        }
+      }
+    }
+  }
 }
