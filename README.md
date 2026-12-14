@@ -1,3 +1,21 @@
+# Erdős–Graham weighted binary splits for infinitely many positive integers
+
+## Original statement
+
+For a positive integer $n$, let $P(n)$ mean that there exist an integer $t\ge 2$ and pairwise distinct positive integers $a_1,\ldots,a_t$ satisfying
+$$\frac{n}{2^n}=\sum_{k=1}^t \frac{a_k}{2^{a_k}}.$$
+Are there infinitely many positive integers $n$ for which $P(n)$ holds?
+
+## Source or original work
+
+Erdős and Graham, Old and New Problems and Results in Combinatorial Number Theory, 1980, printed page 63.
+
+## Definitions and assumptions
+
+Take $n,t,a_1,\ldots,a_t$ to be positive integers. The sum is an equality in $\mathbb{Q}$.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
